@@ -61,14 +61,14 @@ class KNN_blas:
             return
         print(f"Accuracy after {len(self.predictions)} predictions: {self.last_acc[-1]} (k={self.last_k[-1]})")
 
-    def plot_accuracy(self, ax, title) ->None:
+    def plot_accuracy(self, ax:plt.axis, title:str) -> None:
         ax.plot(self.last_k, self.last_acc)
         ax.set_title(title)
         ax.set_xlabel("k")
         ax.set_ylabel("accuracy")
 
         
-    def plot(self, point: np.array, training_data: np.array, training_target: np.array, prediction: int)-> None:
+    def plot(self, point: np.array, training_data: np.array, training_target: np.array, prediction: int) -> None:
         dim = len(point)
         pro = None
         if dim == 1:

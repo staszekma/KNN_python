@@ -54,6 +54,7 @@ if __name__ == '__main__':
     our_timer_stop = timer()
     our_time = our_timer_stop - our_timer_start
     print(f"Predicting with k from 1 to {max_k} took our knn {our_time}s")
+    print(f"Our KNN (finished in {our_time}s) vs sklearn KNN (finished in {sk_time}s)")
     
     fig, ((ax_our, ax_sk, ax_diff), (ax_our_time, ax_sk_time, ax_diff_time)) = plt.subplots(2, 3, figsize=(14, 9))
 
@@ -91,6 +92,5 @@ if __name__ == '__main__':
 
  
     fig.tight_layout()
-    plt.title(f"Our KNN (finished in {our_time}s)\nvs\n sklearn KNN (finished in {sk_time}s)")
     plt.show()
     
